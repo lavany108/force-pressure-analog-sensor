@@ -21,12 +21,6 @@ const uint8_t SENSOR_PIN = A0;
 /** @brief Sampling interval in milliseconds. */
 const unsigned long SAMPLE_MS = 500UL;
 
-/**
- * @brief Latest ADC reading from the sensor.
- * @details Holds the most recent value returned by analogRead(SENSOR_PIN). Range is 0-1023
- * for a standard 10-bit ADC on most Arduino-compatible boards.
- * @todo Consider reducing scope: make this local to loop() unless it needs to be global.
- */
 int value = 0;
 
 /**
